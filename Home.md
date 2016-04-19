@@ -5,7 +5,7 @@ IOTでは、ネットをググってばかりいても何も始まらないよ�
 ## ビーコン
 
 - Raspberry Pi 3 は Bluetooth 対応済みのため、また、Raspbianに bluez が含まれており、iBeacon/Eddystone として機能させるのは容易であった。Googleがgithub上にEddystone化するコードを公開済み。
-- node.js に不慣れだったが、時間がたつにつれ慣れてきた。IOTのSDN GWでは event-driven な node.js が多用される？Java => Python => Go と習得したが、今度は　node.js を習得したい。Pythonではtornadoを多用したが、node.jsではコルーチンが言語使用に最初から組み込まれている。
+- node.js に不慣れだったが、時間がたつにつれ慣れてきた。IOTのSDN GWでは event-driven な node.js が多用される？Java => Python => Go と習得したが、今度は　node.js を習得したい。私は、Pythonではtornadoを多用したが、node.jsではコルーチンが言語使用に最初から組み込まれているところが面白く思えた。
 
 ## スマホ
 
