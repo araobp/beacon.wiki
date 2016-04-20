@@ -46,3 +46,5 @@ IOTでは、ネットをググってばかりいても何も始まらない！�
 
 ## システム開発からサービス開発へ
 - [東芝のサービス開発論](https://www.toshiba.co.jp/tech/review/2015/10/70_10pdf/f06.pdf)
+- [CloudFoundryのメンバー企業](https://www.cloudfoundry.org/membership/members/)
+
