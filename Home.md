@@ -82,3 +82,9 @@ IOT時代では、ネットをググってばかりいても何も始まらな�
 - [CloudFoundryのメンバー企業](https://www.cloudfoundry.org/membership/members/)
 - [富士通が企業向けの新たなクラウドを発表、SIのモデルを刷新し「攻めのIT」のパートナー目指す](http://it.impressbm.co.jp/articles/-/12346)
 - [AWS 東急ハンズの事例 AWSサミット2013](http://www.slideshare.net/sakuramaru55/130605-aws-v11)
+
+## IOT向けGUI
+
+デバイスがTablet PCである事が多く、このごろは、Androidを採用したものを良く見かける。であるなら、Tablet PCでもPCでも共通に扱えるWeb Frameworkを使った方が良さそう。一般的には、こういう場合、MEANを使う事が考えられる。
+
+私もHTML5/CSS/JavaScriptでAJAXを多用したSPAを良く書いていたので、MEANでGUIを作ってみたい。
