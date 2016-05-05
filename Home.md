@@ -45,6 +45,16 @@ AWSやGCPは、IOTサービスやアーキテクチャーが固まった後で�
 - AWSだとプログラミングの楽しみが失われる。一方、Googleは面白いおもちゃを無料で配って開発者を味方につける。構築屋はAWSへ興味、開発屋はGoogleへ興味になるのでは。これだと、「Google+Google以外の開発者の組み合わせ」の方が以外性あるものが出てくる可能性あり。
 - Googleの次のおもちゃはBrillo/Weave。IOTそのもので、これが楽しそう。一方、AWSはSDKをくばっただけで、開発者からみて面白みなし。
 
+## AWSはイマイチ
+
+AWSは、AWSの世界に閉じたやり方を強要する。これがストレスになり、開発者を味方につけられない（クローズドな技術へ依存する事へのリスク）。
+
+Googleの場合、開発ツール・ライブラリ・言語をオープン化し、開発者を味方につけている。
+
+Googleの[Beam](https://wiki.apache.org/incubator/BeamProposal)も一例。
+
+今後、AWSとGCPの２強になるなら、AWSはクローズド系、GCPはオープン系路線を歩むのか？
+
 ## 自宅開発環境は Raspberry Pi と PCで完結
 
 - Raspberry Pi でも MEAN stack が動くから、モダンな Webアプリ開発手法を採用。
